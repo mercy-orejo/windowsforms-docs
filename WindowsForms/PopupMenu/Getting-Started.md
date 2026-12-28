@@ -10,7 +10,7 @@ documentation: ug
 # Getting Started with Windows Forms PopupMenu
 
 >**Important**
-Starting with v16.2.0.x, if you refer to Syncfusion<sup>®</sup> assemblies from trial setup or from the NuGet feed, include a license key in your projects. Refer to this [link](https://help.syncfusion.com/common/essential-studio/licensing/overview) to learn about registering Syncfusion<sup>®</sup> license key in your Windows Forms application to use our components.
+Starting with v16.2.0.x, if you refer to Syncfusion<sup>®</sup> assemblies from trial setup or from the NuGet feed, include a license key in your projects. Refer to this [Syncfusion Essential Studio licensing](https://help.syncfusion.com/common/essential-studio/licensing/overview) to learn about registering Syncfusion<sup>®</sup> license key in your Windows Forms application to use our components.
 
 This section provides a quick overview for working with the **PopupMenu** control in a WinForms application.
 
