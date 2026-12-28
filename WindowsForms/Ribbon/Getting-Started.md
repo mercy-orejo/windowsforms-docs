@@ -395,7 +395,7 @@ this.forwardButton});
 
 #### Adding ToolStripButton to simplified layout
 
-When the simplified layout is enabled, the ToolStripButton can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripButton can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -507,7 +507,7 @@ this.tagsToolStripEx.Items.AddRange(new ToolStripItem[] { readUnreadPanel });
 
 #### Adding ToolStripRadioButton to simplified layout
 
-When the simplified layout is enabled, the ToolStripRadioButton can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripRadioButton can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -613,7 +613,7 @@ this.tagsToolStripEx.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
 
 #### Adding ToolStripDropDownButton to simplified layout
 
-When the simplified layout is enabled, the ToolStripDropDownButton can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripDropDownButton can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -890,7 +890,7 @@ Me.moveToolStripEx.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.m
 
 #### Adding ToolStripSplitButtonEx to simplified layout
 
-When the simplified layout is enabled, the ToolStripSplitButtonEx can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripSplitButtonEx can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -956,7 +956,7 @@ Me.moveToolStripEx.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.r
 
 #### Adding ToolStripSplitButton to simplified layout
 
-When the simplified layout is enabled, the ToolStripSplitButton can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripSplitButton can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1196,7 +1196,7 @@ this.quickGallery});
 
 ### Adding ToolStripGallery to simplified layout
 
-When the simplified layout is enabled, the ToolStripGallery can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripGallery can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1266,7 +1266,7 @@ Me.messagesToolStripEx.Items.Add(showAsConversationCheckBox)
 
 ### Adding ToolStripCheckBox to simplified layout
 
-When the simplified layout is enabled, the ToolStripCheckBox can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripCheckBox can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1332,7 +1332,7 @@ In the code, the text box will be added to a panel and the panel will be added t
 
 ### Adding ToolStripTextBox to simplified layout
 
-When the simplified layout is enabled, the ToolStripTextBox can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripTextBox can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1397,7 +1397,7 @@ Me.layoutToolStripEx.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me
 
 ### Adding ToolStripProgressBar to simplified layout
 
-When the simplified layout is enabled, the ToolStripProgressBar can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripProgressBar can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1458,7 +1458,7 @@ Me.progressbarPanelItem.Items.Add(Me.loadingToolStripLabel)
 
 ### Adding ToolStripLabel to simplified layout
 
-When the simplified layout is enabled, the ToolStripLabel can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripLabel can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1510,7 +1510,7 @@ Me.tagsToolStripEx.Items.Add(toolStripSeparator)
 
 ### Adding ToolStripSeparator to simplified layout
 
-When the simplified layout is enabled, the ToolStripSeparator can be added and displayed in a single line as shown below. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+When the simplified layout is enabled, the ToolStripSeparator can be added and displayed in a single line as shown below. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 {% tabs %}
 
@@ -1808,6 +1808,6 @@ N> ApplicationMenu can be accessed only when ribbon style is Office2007
 
 ## Set simplified layout
 
-The simplified layout is designed to display the most commonly used Ribbon commands in a single line interface, allowing more screen space for compact content viewing, while other commands are placed inside the overflow menu. For details, see the [Ribbon simplified layout guide](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
+The simplified layout is designed to display the most commonly used Ribbon commands in a single line interface, allowing more screen space for compact content viewing, while other commands are placed inside the overflow menu. To know more about the simplified layout, refer to the [Ribbon simplified layout documentation](https://help.syncfusion.com/windowsforms/ribbon/simplifiedlayout).
 
 N> You can also explore our [WinForms Ribbon example](https://github.com/syncfusion/winforms-demos/tree/master/ribbon) that shows how to accommodates all the tools required for an application in a single, easy-to-navigate user interface similar to Microsoft Office. 
