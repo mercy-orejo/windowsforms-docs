@@ -448,6 +448,6 @@ End Sub
 
 {% endseealso %}
 
-For the complete example, refer to the [WinForms Chart getting started sample](https://github.com/SyncfusionExamples/winforms-chart-getting-started).
+You can find the complete [WinForms Chart getting started sample](https://github.com/SyncfusionExamples/winforms-chart-getting-started).
 
 N> You can also explore our [WinForms Chart example](https://github.com/syncfusion/winforms-demos/tree/master/chart) that shows how to render various chart types as well as how to easily configure with built-in support for creating stunning visual effects.
