@@ -10,7 +10,7 @@ documentation: ug
 # Getting Started with Windows Forms xp toolbar (XPToolbar)
 
 >**Important**
-Starting with v16.2.0.x, if you refer to Syncfusion assemblies from trial setup or from the NuGet feed, include a license key in your projects. Refer to the [Syncfusion licensing documentation](https://help.syncfusion.com/common/essential-studio/licensing/overview) to learn about registering Syncfusion license key in your Windows Forms application to use our components.
+Starting with v16.2.0.x, if you refer to Syncfusion assemblies from trial setup or from the NuGet feed, include a license key in your projects. To learn about registering Syncfusion license key in your Windows Forms application to use our components, refer to the [Syncfusion licensing documentation](https://help.syncfusion.com/common/essential-studio/licensing/overview).
 
 This section provides a quick overview for working with the **XPToolbar** control in a WinForms application.
 
